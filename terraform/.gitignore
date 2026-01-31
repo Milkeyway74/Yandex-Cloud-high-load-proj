@@ -1,0 +1,20 @@
+# Локальные файлы Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+lockbox.tf
+
+# Файлы с ключами
+key.json
+terraform-sa-key.json
+*.pem
+*.key
+
+# Метаданные
+vm_metadata.txt
+
+# Файлы провайдеров
+terraform-provider-*

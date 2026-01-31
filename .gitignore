@@ -1,0 +1,42 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.backup
+terraform/key.json
+terraform/terraform-sa-key.json
+terraform/vm_metadata.txt
+terraform/terraform.tfvars
+terraform/.terraform.lock.hcl
+#terraform/variables.tf
+
+# Файлы провайдеров
+terraform/.terraform/providers/
+
+# Большие файлы
+*.exe
+*.dmg
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Docker
+.dockerignore
+Dockerfile
